@@ -1,0 +1,84 @@
+RETAIL SALES ANALYSIS REPORT
+
+Total Sales: 2297200.86
+Total Profit: 286397.02
+Total Orders: 5009
+Average Sales: 229.86
+
+SALES BY CATEGORY
+Category
+Furniture          741999.7953
+Office Supplies    719047.0320
+Technology         836154.0330
+
+SALES BY REGION
+Region
+Central    501239.8908
+East       678781.2400
+South      391721.9050
+West       725457.8245
+
+TOP 10 PRODUCTS
+Product Name
+Canon imageCLASS 2200 Advanced Copier                                          61599.824
+Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind    27453.384
+Cisco TelePresence System EX90 Videoconferencing Unit                          22638.480
+HON 5400 Series Task Chairs for Big and Tall                                   21870.576
+GBC DocuBind TL300 Electric Binding System                                     19823.479
+GBC Ibimaster 500 Manual ProClick Binding System                               19024.500
+Hewlett Packard LaserJet 3310 Copier                                           18839.686
+HP Designjet T520 Inkjet Large Format Printer - 24" Color                      18374.895
+GBC DocuBind P400 Electric Binding System                                      17965.068
+High Speed Automatic Electric Letter Opener                                    17030.312
+
+MONTHLY SALES
+Month
+2014-01     14236.8950
+2014-02      4519.8920
+2014-03     55691.0090
+2014-04     28295.3450
+2014-05     23648.2870
+2014-06     34595.1276
+2014-07     33946.3930
+2014-08     27909.4685
+2014-09     81777.3508
+2014-10     31453.3930
+2014-11     78628.7167
+2014-12     69545.6205
+2015-01     18174.0756
+2015-02     11951.4110
+2015-03     38726.2520
+2015-04     34195.2085
+2015-05     30131.6865
+2015-06     24797.2920
+2015-07     28765.3250
+2015-08     36898.3322
+2015-09     64595.9180
+2015-10     31404.9235
+2015-11     75972.5635
+2015-12     74919.5212
+2016-01     18542.4910
+2016-02     22978.8150
+2016-03     51715.8750
+2016-04     38750.0390
+2016-05     56987.7280
+2016-06     40344.5340
+2016-07     39261.9630
+2016-08     31115.3743
+2016-09     73410.0249
+2016-10     59687.7450
+2016-11     79411.9658
+2016-12     96999.0430
+2017-01     43971.3740
+2017-02     20301.1334
+2017-03     58872.3528
+2017-04     36521.5361
+2017-05     44261.1102
+2017-06     52981.7257
+2017-07     45264.4160
+2017-08     63120.8880
+2017-09     87866.6520
+2017-10     77776.9232
+2017-11    118447.8250
+2017-12     83829.3188
+Freq: M
