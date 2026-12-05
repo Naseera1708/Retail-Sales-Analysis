@@ -23,6 +23,7 @@ product performance, and regional sales patterns.
 
 ## Project Structure
 
+```text
 Retail-Sales-Analysis/
 ├── data/
 │   ├── raw/
@@ -36,6 +37,7 @@ Retail-Sales-Analysis/
 │   └── visualize_sales.py
 ├── requirements.txt
 └── README.md
+```
 
 ## Project Workflow
 1. Dataset exploration
